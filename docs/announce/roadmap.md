@@ -94,7 +94,7 @@ View client versions, upcoming network upgrades, and release history. Browse [al
 <div class="si-board">
 <a class="si-board__card si-board__card--next" href="#bsc-geth">
 <span class="si-board__client">BSC (geth)</span>
-<span class="si-board__row"><span>Run</span><strong>v1.8.2-hotfix</strong></span>
+<span class="si-board__row"><span>Run</span><strong>v1.8.3</strong></span>
 <span class="si-board__row"><span>Next</span><strong>v1.8.3</strong></span>
 <span class="si-board__count">Testnet only · mainnet date to be announced</span>
 </a>
@@ -122,6 +122,14 @@ View client versions, upcoming network upgrades, and release history. Browse [al
 <div class="si-tl__links" markdown="span">[Announcement](./hooke-bsc.md)</div>
 </div>
 </li>
+<li class="si-tl si-tl--current" markdown="1">
+<div class="si-tl__date"><span>Released</span><time datetime="2026-12-28T08:19:20.595493+00:00">28 Dec 2026</time><span>08:19 UTC</span></div>
+<div class="si-tl__dot"></div>
+<div class="si-tl__card" markdown="1">
+<div class="si-tl__head"><span class="si-tl__version">v1.8.3</span><span class="si-badge si-badge--current">Current</span><span class="si-badge">Release</span><span class="si-badge si-badge--mandatory">Mandatory</span></div>
+<div class="si-tl__links" markdown="span">[Details](./bsc-mainnet-mandatory-v183-upgrade-for-validators.md) [Release notes](https://github.com/bnb-chain/bsc/releases/tag/v1.8.3)</div>
+</div>
+</li>
 <li class="si-tl si-tl--activated" markdown="1">
 <div class="si-tl__date"><span class="si-tl__network">Chapel Testnet activation</span><time datetime="2026-12-21T06:30:00+00:00">21 Dec 2026</time><span>06:30 UTC</span></div>
 <div class="si-tl__dot"></div>
@@ -138,28 +146,21 @@ View client versions, upcoming network upgrades, and release history. Browse [al
 <div class="si-tl__links" markdown="span">[Announcement](./jenner-bsc.md) [Release notes](https://github.com/bnb-chain/bsc/releases/tag/v1.8.2)</div>
 </div>
 </li>
-<li class="si-tl si-tl--current" markdown="1">
+<li class="si-tl si-tl--superseded" markdown="1">
 <div class="si-tl__date"><span>Released</span><time datetime="2026-12-03T02:42:07+00:00">3 Dec 2026</time><span>02:42 UTC</span></div>
 <div class="si-tl__dot"></div>
 <div class="si-tl__card" markdown="1">
-<div class="si-tl__head"><span class="si-tl__version">v1.8.2-hotfix</span><span class="si-badge si-badge--current">Current</span><span class="si-badge">Release</span><span class="si-badge si-badge--recommended">Recommended</span></div>
+<div class="si-tl__head"><span class="si-tl__version">v1.8.2-hotfix</span><span class="si-badge si-badge--superseded">Superseded</span><span class="si-badge">Release</span><span class="si-badge si-badge--recommended">Recommended</span></div>
 <div class="si-tl__links" markdown="span">[Details](./bsc-v182-hotfix.md) [Release notes](https://github.com/bnb-chain/bsc/releases/tag/v1.8.2-hotfix)</div>
-</div>
-</li>
-<li class="si-tl si-tl--superseded" markdown="1">
-<div class="si-tl__date"><span class="si-tl__network">Mainnet activation</span><time datetime="2026-08-25T02:30:00+00:00">25 Aug 2026</time><span>02:30 UTC</span></div>
-<div class="si-tl__dot"></div>
-<div class="si-tl__card" markdown="1">
-<div class="si-tl__head"><span class="si-tl__version">v1.7.7</span><span class="si-badge si-badge--superseded">Superseded</span><span class="si-badge si-badge--fork">Pasteur Hard Fork</span><span class="si-badge si-badge--mandatory">Mandatory</span></div>
-<div class="si-tl__links" markdown="span">[Announcement](./pasteur-bsc.md) [Release notes](https://github.com/bnb-chain/bsc/releases/tag/v1.7.7)</div>
 </div>
 </li>
 </ol>
 
 <details class="si-more" markdown="1">
-<summary>Earlier upgrades · 8</summary>
+<summary>Earlier upgrades · 9</summary>
 <div class="si-more__year">2026</div>
 <ul class="si-more__list" markdown="1">
+<li markdown="1"><span class="si-more__date">Mainnet activation<br>25 Aug 2026</span><span class="si-more__what"><span class="si-more__version">v1.7.7</span><span class="si-badge si-badge--superseded">Superseded</span><span class="si-badge si-badge--fork">Pasteur Hard Fork</span><span class="si-badge si-badge--mandatory">Mandatory</span></span><span class="si-more__links" markdown="span">[Announcement](./pasteur-bsc.md) [Release notes](https://github.com/bnb-chain/bsc/releases/tag/v1.7.7)</span></li>
 <li markdown="1"><span class="si-more__date">Mainnet activation<br>28 Apr 2026</span><span class="si-more__what"><span class="si-more__version">v1.7.2</span><span class="si-badge si-badge--superseded">Superseded</span><span class="si-badge si-badge--fork">Mendel Hard Fork</span><span class="si-badge si-badge--mandatory">Mandatory</span></span><span class="si-more__links" markdown="span">[Announcement](./mendel-bsc.md) [Release notes](https://github.com/bnb-chain/bsc/releases/tag/v1.7.2)</span></li>
 <li markdown="1"><span class="si-more__date">Mainnet activation<br>14 Jan 2026</span><span class="si-more__what"><span class="si-more__version">v1.6.4</span><span class="si-badge si-badge--superseded">Superseded</span><span class="si-badge si-badge--fork">Fermi Hard Fork</span><span class="si-badge si-badge--mandatory">Mandatory</span></span><span class="si-more__links" markdown="span">[Announcement](./fermi-bsc.md) [Release notes](https://github.com/bnb-chain/bsc/releases/tag/v1.6.4)</span></li>
 </ul>

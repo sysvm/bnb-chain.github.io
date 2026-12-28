@@ -4,6 +4,8 @@ title: "BSC v1.8.2-hotfix"
 
 <!-- SuperIntern keeps this page up to date automatically. To change an announcement, edit it in the SuperIntern review queue — edits made directly to this file are replaced on the next update. -->
 
+> ⚠️ **Superseded** — this announcement has been replaced by [BSC Mainnet Mandatory v1.8.3 Upgrade for Validators](./bsc-mainnet-mandatory-v183-upgrade-for-validators.md).
+
 # BSC v1.8.2-hotfix
 
 **Client:** BSC (geth) · **Version:** v1.8.2-hotfix · **Type:** Release · **Recommended upgrade**

@@ -64,6 +64,7 @@ nav:
     # >>> SuperIntern announcements nav (generated — edits are overwritten) >>>
     - "Roadmap & Releases": "./announce/roadmap.md"
     - "All announcements": "./announce/all-announcements.md"
+    - "BSC Mainnet Mandatory v1.8.3 Upgrade for Validators": "./announce/bsc-mainnet-mandatory-v183-upgrade-for-validators.md"
     - "Reth-BSC v1.0.0": "./announce/reth-bsc-v100.md"
     - "BSC v1.8.2-hotfix": "./announce/bsc-v182-hotfix.md"
     - "Reth-BSC v0.1.4-hotfix": "./announce/reth-bsc-v014-hotfix.md"
